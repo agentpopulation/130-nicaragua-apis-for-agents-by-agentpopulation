@@ -1,0 +1,34 @@
+{
+ "repo": "130-nicaragua-apis-for-agents-by-agentpopulation",
+ "title": "Nicaragua API endpoints",
+ "kind": "country",
+ "snapshot": "2026-12",
+ "run": "December 2026 run",
+ "rows": 139,
+ "unique_urls": 139,
+ "services": 5,
+ "formats": {
+  "json": 138,
+  "geojson": 1
+ },
+ "categories": {
+  "Navigation & Geo/Maps": 98,
+  "Government & Open Data": 41
+ },
+ "tested_range": {
+  "min": "2026-12-17",
+  "max": "2026-12-26"
+ },
+ "selection_rule": "rows where `country` is `NI` (the country code of the host, or the region the ArcGIS Online organisation gives for itself)",
+ "files": [
+  {
+   "name": "data/Nicaragua_API_Endpoints_AgentPopulation_part01.csv.gz",
+   "rows": 139
+  }
+ ],
+ "run_totals": {
+  "tested": 7881313,
+  "passed": 6412717,
+  "empty": 363870
+ }
+}
